@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wall of Love | Meeticulous</title>
+<meta name="claude:search" content="A redesigned testimonial wall for Meeticulous, an Indian online booking tool. Visitors read host stories, filter them by theme such as payments or reminders, and start free. A components view lists the reusable pieces and their states. Similar to a customer wall of love or testimonials page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="wrap">
+<header class="top">
+ <a class="logo" href="#wall">Meeticulous</a>
+ <nav aria-label="Page views"><a href="#wall" id="n-wall">Wall of Love</a><a href="#components" id="n-comp">Components</a></nav>
+</header>
+
+<main id="content">
+<div id="v-wall">
+ <section class="hero">
+  <h1>Loved by the hosts who use it every day.</h1>
+  <p>Real stories from Meeticulous hosts who save time, get paid before the call and see fewer no-shows. Each one is published with the host’s approval.</p>
+  <a class="btn primary" href="https://meeticulous.com/become-a-host">Start free</a>
+ </section>
+
+ <div class="stats" id="stats" aria-label="Wall summary"></div>
+ <div id="featured"></div>
+
+ <div class="toolbar">
+  <h2>Host stories</h2>
+  <div class="chips" role="group" aria-label="Filter stories by theme" id="chips"></div>
+ </div>
+ <p class="count" id="count" aria-live="polite"></p>
+ <div class="masonry" id="wall"></div>
+ <section id="quickwrap" aria-label="One-line reviews"><h2 style="font-size:1.2rem;margin:32px 0 12px">In a few words</h2><div class="quick" id="quick"></div></section>
+
+ <section class="cta">
+  <h2>Your bookings could be next.</h2>
+  <p>Free to start. Share one link, get paid by UPI or card when clients book.</p>
+  <div class="row"><a class="btn primary" href="https://meeticulous.com/become-a-host">Start free</a><a class="btn secondary" href="https://meeticulous.com/contact">Book a demo</a></div>
+ </section>
+ <p class="review">Already a host? <a href="mailto:team@meeticulous.com?subject=My%20Meeticulous%20review">Leave a review</a></p>
+</div>
+
+<div id="v-comp" class="spec" hidden>
+ <section class="hero" style="padding-bottom:0"><h1>Components</h1><p>Everything on the Wall of Love is built from these pieces. Tokens are CSS variables on <code>:root</code>, with dark values included.</p></section>
+ <section><h2>Tokens</h2><div class="tokens" id="tk"></div></section>
+ <section><h2>Story card</h2><p class="note">One markup, three variants. Quote first, then person, then theme tags. Missing role falls back to “Host on Meeticulous”. A booking page link appears only when the host has one.</p><div class="variants" id="cv"></div></section>
+ <section><h2>Filter chip</h2><p class="note">A toggle button using <code>aria-pressed</code>. Disabled when a theme has no stories. Minimum 44px tall.</p><div class="pill-row" id="cp"></div></section>
+ <section><h2>Button</h2><p class="note">Primary for the single main action per section. Secondary for alternatives. Review links stay as plain text links.</p><div class="pill-row" id="cb"></div></section>
+ <section><h2>Stat tile</h2><p class="note">Counts are computed from the story data, so they can never drift from what is on the page.</p><div class="stats" id="cs" style="max-width:520px"></div></section>
+ <section><h2>CTA band</h2><p class="note">Heading, one line of support, one primary and one secondary action. Stacks left-aligned on mobile.</p><div class="cta" style="margin:0"><h2>Your bookings could be next.</h2><p>Free to start. Share one link, get paid by UPI or card when clients book.</p><div class="row"><span class="btn primary">Start free</span><span class="btn secondary">Book a demo</span></div></div></section>
+</div>
+</main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
