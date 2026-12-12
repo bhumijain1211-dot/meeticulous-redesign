@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>No-show cost calculator | Meeticulous</title>
+<meta name="claude:search" content="A free calculator where service professionals in India enter monthly bookings, booking value and no-show rate to see what missed appointments cost per year and how much upfront payment and reminders could recover. Includes FAQs and guides. Similar to an ROI or no-show loss calculator.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="https://meeticulous.com/">Meeticulous</a><a class="btn primary sm" href="https://meeticulous.com/become-a-host">Get started free</a></header>
+<main>
+ <p class="crumb"><a href="https://meeticulous.com/tools">Tools</a> / No-show cost calculator</p>
+ <section class="hero">
+  <h1>What are no-shows costing you?</h1>
+  <p>Every missed appointment is a slot you can’t resell and time you can’t bill. Enter your numbers to see the yearly cost, and how much you could win back with upfront payment and reminders.</p>
+ </section>
+
+ <div class="grid">
+  <section class="panel" aria-labelledby="in-h">
+   <h2 id="in-h">Your numbers</h2>
+   <p class="state" id="state">Example numbers. Change them to yours.</p>
+   <div class="f"><label for="b">Bookings per month</label><span class="hint" id="bh">Appointments you take in a typical month</span>
+    <div class="in" id="bw"><input id="b" type="number" inputmode="numeric" min="0" max="10000" value="40" aria-describedby="bh be"></div><p class="err" id="be"></p></div>
+   <div class="f"><label for="v">Average booking value</label><span class="hint" id="vh">What one booking is worth to you</span>
+    <div class="in" id="vw"><span aria-hidden="true">₹</span><input id="v" type="number" inputmode="numeric" min="0" max="1000000" value="1200" aria-describedby="vh ve"></div><p class="err" id="ve"></p></div>
+   <div class="f"><label for="r">No-show rate: <output id="ro">18</output>%</label><span class="hint" id="rh">Share of bookings that don’t show up. Many service businesses see 10–30%.</span>
+    <input id="r" type="range" min="0" max="60" step="1" value="18" aria-describedby="rh">
+    <div class="presets" role="group" aria-label="Quick no-show rates"><button type="button" class="pre" data-r="10">10%</button><button type="button" class="pre" data-r="15">15%</button><button type="button" class="pre" data-r="20">20%</button><button type="button" class="pre" data-r="30">30%</button></div></div>
+   <div class="f" style="margin-bottom:0"><label for="t">Goal after changes: <output id="to">5</output>%</label><span class="hint" id="th">No-show rate with upfront payment and reminders. A prepaid slot is rarely skipped.</span>
+    <input id="t" type="range" min="0" max="60" step="1" value="5" aria-describedby="th"></div>
+  </section>
+
+  <section aria-label="Results">
+   <div class="hero-res">
+    <p id="sum" role="status" aria-live="polite"></p>
+    <div class="big" id="yr">₹0</div>
+    <p>lost to no-shows every year</p>
+    <div class="row"><div class="mini"><b id="mo">₹0</b><span>lost per month</span></div><div class="mini"><b id="ns">0</b><span>no-shows per month</span></div></div>
+   </div>
+   <div class="rec">
+    <h2>You could win back</h2>
+    <div class="big" id="rc">₹0</div>
+    <p style="margin:0" id="rcs"></p>
+    <div class="bar" aria-hidden="true"><i id="b1" style="width:0"></i><i id="b2" style="width:0"></i></div>
+    <div class="legend" aria-hidden="true"><span>Recovered</span><span>Still lost</span></div>
+    <p class="note" id="net"></p>
+   </div>
+   <p class="how">How it’s worked out: bookings × no-show rate = no-shows. No-shows × booking value = monthly loss. × 12 = yearly loss. Recoverable = the drop from your rate to your goal.</p>
+  </section>
+ </div>
+
+ <section class="next">
+  <h2>Stop losing that money</h2>
+  <p>Meeticulous collects payment when a client books and sends automatic WhatsApp and email reminders before every appointment. These are the two things that cut no-shows most.</p>
+  <div class="acts"><a class="btn primary" id="cta" href="https://meeticulous.com/become-a-host">Create your booking page</a><a href="https://meeticulous.com/features/notifications">How reminders work</a><a href="https://meeticulous.com/pricing">See pricing</a></div>
+ </section>
+
+ <h2 class="sec">Questions</h2>
+ <div>
+  <details class="q"><summary>How is the cost of a no-show calculated?</summary><p>No-shows per month = monthly bookings × no-show rate. Multiply by the average booking value for the monthly loss, then by 12 for the year.</p></details>
+  <details class="q"><summary>What is an average no-show rate?</summary><p>It varies by industry. Many service businesses see 10–30% of bookings turn into no-shows, and more for free slots with no reminder. If you don’t track it yet, start with 15–20%.</p></details>
+  <details class="q"><summary>How do I reduce no-shows?</summary><p>The two biggest levers are taking payment upfront when the client books and sending automatic reminders. WhatsApp reminders in particular are opened far more often than email in India. Meeticulous does both out of the box.</p></details>
+  <details class="q"><summary>Is this calculator free?</summary><p>Yes, and there’s no sign-up. Meeticulous is free to start, and Pro is a flat-fee plan with 0% commission on appointments.</p></details>
+ </div>
+
+ <h2 class="sec">Guides</h2>
+ <ul class="guides">
+  <li><a href="https://meeticulous.com/blog/how-to-reduce-no-shows">How to reduce no-shows: a playbook for Indian appointments</a></li>
+  <li><a href="https://meeticulous.com/blog/cancellation-policy-template">Cancellation policy for appointments: templates and ₹ examples</a></li>
+  <li><a href="https://meeticulous.com/blog/advance-payment-for-appointments">Advance payment for appointments: how to take it in India</a></li>
+  <li><a href="https://meeticulous.com/blog/appointment-reminder-templates">WhatsApp reminder messages for appointments: 36 templates</a></li>
+ </ul>
+ <p class="also">Also try the <a href="https://meeticulous.com/tools/gst-calculator">GST calculator</a> and the <a href="https://meeticulous.com/earnings-calculator">earnings calculator</a>.</p>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
